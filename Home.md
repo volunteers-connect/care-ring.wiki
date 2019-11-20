@@ -10,6 +10,7 @@ Here's some neat links:
 * [React Native Router](https://github.com/jmurzy/react-router-native)
 * [Neo4J Training](https://neo4j.com/graphacademy/online-training/introduction-to-neo4j/)
 * [Github Syntax](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
+* [Hooks Interactive Videos](https://scrimba.com/p/p7P5Hd/crmJRqfm)
 
 ### Team Agreements
 

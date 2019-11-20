@@ -8,8 +8,10 @@ Here's some neat links:
 * [Icons](https://expo.github.io/vector-icons/)
 * [NativeBase Docs](https://docs.nativebase.io/Components.html#Components)
 * [React Native Router](https://github.com/jmurzy/react-router-native)
+* [React Native DevTools](https://github.com/jhen0409/react-native-debugger)
 
 ### Map API
+* [Google Map Javascript API Docs](https://developers.google.com/maps/documentation/javascript/tutorial)
 * [ngrok - Exposes Maps to Front-End](https://ngrok.com/docs)
 
 ### Backend

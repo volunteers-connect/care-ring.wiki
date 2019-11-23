@@ -18,9 +18,17 @@ Here's some neat links:
 * [React Native Google Map tutorial - Xcode doesn't play nice with google maps but this kind woman has figured out the good way of doing this for us](https://codeburst.io/react-native-google-map-with-react-native-maps-572e3d3eee14)
 * [PostGIS Documentation - Allows Location Queries in SQL](https://postgis.net/)
 
+### Neo4j 
+* [Training](https://neo4j.com/graphacademy/online-training/introduction-to-neo4j/)
+* [Certification](https://neo4j.com/graphacademy/)
+* [Real-Time Recommendation Database examples](https://neo4j.com/graphgists/?category=real-time-recommendations)
+* [Cypher Manual](https://neo4j.com/docs/cypher-manual/current/)
+* [More Cypher Docs](https://neo4j.com/docs/cypher-refcard/current/)
+* [ALL VIDEOS](https://www.youtube.com/channel/UCvze3hU6OZBkB1vkhH2lH9Q)
+
+
 ### Backend
 * [Image Storing](https://cloudinary.com/?utm_source=google&utm_medium=cpc&utm_campaign=Abrand&utm_content=318297969036&utm_term=cloudinary%20image%20upload&gclid=Cj0KCQiA5dPuBRCrARIsAJL7oehM7HjXOPzbwjq5AC8o5fYDCAVGFG0_IuY-Dw4-bHYUQEIOI_ei9bAaAnuWEALw_wcB)
-* [Neo4J Training](https://neo4j.com/graphacademy/online-training/introduction-to-neo4j/)
 
 ### React / Redux
 * [React Hooks Interactive Videos](https://scrimba.com/p/p7P5Hd/crmJRqfm)

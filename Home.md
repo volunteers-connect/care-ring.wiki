@@ -1,18 +1,17 @@
 Welcome to the volunteer-me wik!
 
-## Online Resources Index
+## Resource Index 📚
 
 ### [React Native](https://github.com/team-radish-team/volunteer-me/wiki/React-Native)
 
 ### [Neo4j](https://github.com/team-radish-team/volunteer-me/wiki/Neo4j)
 
-### [Map API](https://github.com/team-radish-team/volunteer-me/wiki/Map-API)
+### [Map API](https://github.com/team-radish-team/volunteer-me/wiki/Map-API) 🗺
 
 ### [React / Redux](https://github.com/team-radish-team/volunteer-me/wiki/React-Redux)
 
-### [Misc.](https://github.com/team-radish-team/volunteer-me/wiki/Misc)
+### [Misc...](https://github.com/team-radish-team/volunteer-me/wiki/Misc) 
 
-## Team Agreements
-
+## Team Agreements 🤝
 * [Established Norms](https://docs.google.com/document/d/1VEnNKrfhfuW2QV1WLCztQXc7CQ-VMv1atZWbMFF6ztg/edit)
 * [Daily Process](https://docs.google.com/document/d/1g6_6FYMbEImZXkcvqEm9LyXILho9A4YEIVWcV12914g/edit)

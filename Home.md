@@ -8,14 +8,7 @@ Here's some neat links:
 
 ### [Map API](https://github.com/team-radish-team/volunteer-me/wiki/Map-API)
 
-### Neo4j 
-* [Training](https://neo4j.com/graphacademy/online-training/introduction-to-neo4j/)
-* [Certification](https://neo4j.com/graphacademy/)
-* [Real-Time Recommendation Database examples](https://neo4j.com/graphgists/?category=real-time-recommendations)
-* [Cypher Manual](https://neo4j.com/docs/cypher-manual/current/)
-* [Cypher Reference Sheet](https://neo4j.com/docs/cypher-refcard/current/)
-* [ALL VIDEOS](https://www.youtube.com/channel/UCvze3hU6OZBkB1vkhH2lH9Q)
-
+### [Neo4j](https://github.com/team-radish-team/volunteer-me/wiki/Neo4j)
 
 ### Backend
 * [Image Storing](https://cloudinary.com/?utm_source=google&utm_medium=cpc&utm_campaign=Abrand&utm_content=318297969036&utm_term=cloudinary%20image%20upload&gclid=Cj0KCQiA5dPuBRCrARIsAJL7oehM7HjXOPzbwjq5AC8o5fYDCAVGFG0_IuY-Dw4-bHYUQEIOI_ei9bAaAnuWEALw_wcB)

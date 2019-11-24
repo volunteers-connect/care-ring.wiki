@@ -15,7 +15,7 @@ Here's some neat links:
 
 ### [React / Redux](https://github.com/team-radish-team/volunteer-me/wiki/React-Redux)
 
-### Misc.
+### [Misc.](https://github.com/team-radish-team/volunteer-me/wiki/Misc)
 * [Github Syntax](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
 
 ### Formatting

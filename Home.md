@@ -15,9 +15,6 @@ Here's some neat links:
 ### [Misc.](https://github.com/team-radish-team/volunteer-me/wiki/Misc)
 * [Github Syntax](https://help.github.com/en/github/writing-on-github/basic-writing-and-formatting-syntax)
 
-### Formatting
-* [Flexbox Playground - Really helpful for quickly configuring what flexbox settings you might need to make something look the way you want](https://yogalayout.com/playground)
-
 ## Team Agreements
 
 * [Established Norms](https://docs.google.com/document/d/1VEnNKrfhfuW2QV1WLCztQXc7CQ-VMv1atZWbMFF6ztg/edit)

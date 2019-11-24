@@ -1,14 +1,12 @@
-Welcome to the volunteer-me wiki!
-
-Here's some neat links:
+Welcome to the volunteer-me wiki index!
 
 ## Online Resources
 
 ### [React Native](https://github.com/team-radish-team/volunteer-me/wiki/React-Native)
 
-### [Map API](https://github.com/team-radish-team/volunteer-me/wiki/Map-API)
-
 ### [Neo4j](https://github.com/team-radish-team/volunteer-me/wiki/Neo4j)
+
+### [Map API](https://github.com/team-radish-team/volunteer-me/wiki/Map-API)
 
 ### [React / Redux](https://github.com/team-radish-team/volunteer-me/wiki/React-Redux)
 

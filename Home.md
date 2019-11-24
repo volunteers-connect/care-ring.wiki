@@ -1,6 +1,6 @@
-Welcome to the volunteer-me wiki index!
+Welcome to the volunteer-me wik!
 
-## Online Resources
+## Online Resources Index
 
 ### [React Native](https://github.com/team-radish-team/volunteer-me/wiki/React-Native)
 

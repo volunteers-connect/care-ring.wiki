@@ -1,4 +1,4 @@
-Welcome to the volunteer-me wik!
+Welcome to the volunteer-me wiki!
 
 ## Resource Index 📚
 

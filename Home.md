@@ -23,7 +23,7 @@ Here's some neat links:
 * [Certification](https://neo4j.com/graphacademy/)
 * [Real-Time Recommendation Database examples](https://neo4j.com/graphgists/?category=real-time-recommendations)
 * [Cypher Manual](https://neo4j.com/docs/cypher-manual/current/)
-* [More Cypher Docs](https://neo4j.com/docs/cypher-refcard/current/)
+* [Cypher Reference Sheet](https://neo4j.com/docs/cypher-refcard/current/)
 * [ALL VIDEOS](https://www.youtube.com/channel/UCvze3hU6OZBkB1vkhH2lH9Q)
 
 

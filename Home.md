@@ -4,11 +4,7 @@ Here's some neat links:
 
 ## Online Resources
 
-### React Native
-* [Icons](https://expo.github.io/vector-icons/)
-* [NativeBase Docs](https://docs.nativebase.io/Components.html#Components)
-* [React Native Router](https://reacttraining.com/react-router/native/guides/quick-start)
-* [React Native DevTools](https://github.com/jhen0409/react-native-debugger)
+### [React Native](https://github.com/team-radish-team/volunteer-me/wiki/React-Native)
 
 ### Map API
 * [Google Map Javascript API Docs](https://developers.google.com/maps/documentation/javascript/tutorial)
